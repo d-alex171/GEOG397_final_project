@@ -1,0 +1,8 @@
+.home-bg {
+    position: fixed;
+    inset: 0;              /* fill the whole window */
+    z-index: -1;           /* sit behind the nav and content */
+    background-image: url("/home_bg.png");
+    background-size: cover;
+    background-position: center;
+  }

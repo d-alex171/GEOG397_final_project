@@ -1,26 +1,30 @@
-import { useState } from "react";
-
-const STREAMLIT_URL = "http://localhost:8501";
+import { Link, Route, Routes } from "react-router";
+import Home from "./pages/home/Home";
+import Shrumbers from "./pages/Shrumbers";
+import Shrubification from "./pages/Shrubification";
+import Team from "./pages/Team";
+import ShrubLogo from "./components/logo/shrub_logo";
+import "./App.css"
 
 export default function App() {
-  const [name, setName] = useState("Alexey");
-
-  // Changing the URL reloads the iframe with the new value
-  const params = new URLSearchParams({ embed: "true", name });
-
   return (
-    <main style={{ maxWidth: 800, margin: "0 auto", padding: 16 }}>
-      <h1>My React App</h1>
-
-      <label>
-        Name: <input value={name} onChange={(e) => setName(e.target.value)} />
-      </label>
-
-      <iframe
-        src={`${STREAMLIT_URL}/?${params}`}
-        title="Streamlit dashboard"
-        style={{ width: "100%", height: 600, border: 0, marginTop: 16 }}
-      />
-    </main>
+    <>
+      
+      <nav className="navigation">
+        <ShrubLogo />
+        <div className="links">
+          <Link to="/">Home</Link>
+          <Link to="/shrumbers">Shrumbers</Link>
+          <Link to="/shrubification">Shrubification</Link>
+          <Link to="/team">Team</Link>
+        </div>
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/shrumbers" element={<Shrumbers />} />
+        <Route path="/shrubification" element={<Shrubification />} />
+        <Route path="/team" element={<Team />} />
+      </Routes>
+    </>
   );
 }
