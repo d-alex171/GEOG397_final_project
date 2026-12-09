@@ -12,12 +12,6 @@ export default function ClickShrubs() {
     
     useEffect(() => {
       const handleClick = (e: MouseEvent) => {
-        const burst = Array.from({ length: 6 }).map((_, i) => ({
-          id: Date.now() + i,
-          x: e.clientX,
-          y: e.clientY,
-        }));
-  
         const newFlower = {
           id: Date.now(),
           x: e.clientX,

@@ -1,0 +1,61 @@
+.interviewBlock {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4efe5;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    min-height: 7rem;
+    margin: 1.5rem;
+    border-radius: 8px;
+}
+
+.shrubCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem;
+}
+
+.albedo {
+    display: flex;
+    flex-direction: row;
+    height: fit-content;
+    gap: 2rem;
+}
+
+.leftAlbedo {
+    width: 70%;
+}
+
+.rightAlbedo {
+    height: 90%;
+    padding: 1rem;
+    width: 30%;
+    background-color: #bac6b8;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 8px;
+
+}
+
+.loop {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+}
+
+.loop img {
+    height: 24rem;
+    width: 25rem;
+}
+
+p {
+    color: #000;
+}
+
+h1 {
+    margin: 3rem;
+}

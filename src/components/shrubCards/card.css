@@ -1,0 +1,48 @@
+.card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #bac6b8;
+    border-radius: 8px;
+    max-width: 40rem;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;       /* keep the image column from being squeezed */
+    width: 12rem;
+}
+
+.left img {
+    width: 12rem;
+    height: 12rem;         /* fixed square */
+    object-fit: cover;    /* crop to fill the square without stretching */
+    border-radius: 4px;
+}
+
+.left p {
+    margin: 0.5rem 0 0;
+    font-weight: 200;
+    text-align: center;
+    font-size: 0.6rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;   /* breaks long words if needed */
+    text-align: center;
+}
+
+.right {
+    flex: 1;
+    width: 10rem;
+}
+
+.right p {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
