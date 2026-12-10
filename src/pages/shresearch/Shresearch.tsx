@@ -54,6 +54,8 @@ export default function Shresearch() {
       Shrubification is a biological process that occurs because of complicated, systems-level interactions between soil, ice, permafrost, the atmosphere, pollinators, incumbent plant species, humans, and the shrubs themselves. Because of this, it’s not one person’s responsibility to shrimit (limit shrub encroachment). Studying shrubification requires researchers, data analysts, satellite data collectors, and institutional backing for knowledge sharing and funding. But you, dear shreader (shrub reader), are not powerless. 
       </p>
       <br></br><br></br>
-
+      <div className="map">
+        <img src="timeline2.png"></img>
+      </div>
     </>);
   }

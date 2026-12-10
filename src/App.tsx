@@ -2,7 +2,7 @@ import { Link, Route, Routes } from "react-router";
 import Home from "./pages/home/Home";
 import Shrumbers from "./pages/shrumbers/Shrumbers";
 import Shrubification from "./pages/shrubification/Shrubification";
-import Team from "./pages/Team";
+import Team from "./pages/team/Team";
 import ShrubLogo from "./components/logo/shrub_logo";
 import "./App.css"
 import Shresearch from "./pages/shresearch/Shresearch";
