@@ -10,6 +10,10 @@
     border-radius: 8px;
 }
 
+.interviewBlock p {
+    color: #000;
+}
+
 .shrubCards {
     display: flex;
     flex-direction: row;
@@ -38,7 +42,10 @@
     text-align: center;
     align-items: center;
     border-radius: 8px;
+}
 
+.rightAlbedo p {
+    color: #000;
 }
 
 .loop {
@@ -50,10 +57,6 @@
 .loop img {
     height: 24rem;
     width: 25rem;
-}
-
-p {
-    color: #000;
 }
 
 h1 {

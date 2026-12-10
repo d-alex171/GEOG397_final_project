@@ -1,0 +1,20 @@
+.map {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.team {
+    display: flex;
+    gap: 2rem;
+}
+
+.team img {
+    height: 100%;
+}
+
+.guardians {
+    width: 15rem;
+}
