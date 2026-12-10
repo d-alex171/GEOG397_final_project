@@ -1,15 +1,17 @@
 import streamlit as st
 import polars as pl
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 @st.cache_data
 def load(file):
-    df = pl.read_csv(file, infer_schema_length=10000)
+    DATA_PATH = Path(__file__).resolve().parent.parent / "data" / file
+    df = pl.read_csv(DATA_PATH, infer_schema_length=10000)
     return df
 
 def plot_thaw_depth(): 
-    thaw_depth_df = load("data/plot_thawdepth_2023-2025_cleaner.csv")
-    canopy_df = load("data/shrub_canopyarea_2025.csv")
+    thaw_depth_df = load("plot_thawdepth_2023-2025_cleaner.csv")
+    canopy_df = load("shrub_canopyarea_2025.csv")
 
     canopy_df = canopy_df.filter(~(pl.col("canopy_area_2025") == "NA")).with_columns(pl.col("canopy_area_2025").cast(pl.Float64))    
     canopy_df = (canopy_df.group_by("Site", "Block.Plot", "Treatment")
