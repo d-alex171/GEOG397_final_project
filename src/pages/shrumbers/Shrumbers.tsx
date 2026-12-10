@@ -1,4 +1,4 @@
-const STREAMLIT_URL = "http://localhost:8501";
+const STREAMLIT_URL = "https://geog397finalproject-mwubzbx42utpzdswotrsya.streamlit.app/";
 
 
 export default function Shrumbers() {
