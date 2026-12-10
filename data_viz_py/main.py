@@ -6,7 +6,7 @@ import os
 
 @st.cache_data
 def load(file):
-    DATA_PATH = Path(__file__).resolve().parent.parent / "data" / file
+    DATA_PATH = "data_viz_py/data/" + file
     df = pl.read_csv(DATA_PATH, infer_schema_length=10000)
     return df
 
