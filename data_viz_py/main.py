@@ -70,10 +70,7 @@ def plot_thaw_depth():
 
 name = st.query_params.get("name", "there")
 
-st.write("Script:", Path(__file__).resolve())
-st.write("Working dir:", os.getcwd())
-st.write("Repo root contents:", sorted(os.listdir(Path(__file__).resolve().parent.parent)))
-st.write("Data folder contents:", sorted(os.listdir(Path(__file__).resolve().parent.parent / "data")))
+
 if name == "shrumbers":
     plot_thaw_depth()
 else:
