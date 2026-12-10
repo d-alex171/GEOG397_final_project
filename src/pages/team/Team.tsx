@@ -4,7 +4,7 @@ export default function Team() {
     return (<>
       <h1>Team</h1>
 
-      <div className="team">
+      <div className="Team">
         <div className="Eliza">
           <img src="./eliza.png"></img>
           <p>
