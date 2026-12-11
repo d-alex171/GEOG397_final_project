@@ -56,6 +56,7 @@ export default function Shresearch() {
       <br></br><br></br>
       <div className="map">
         <img src="timeline2.png"></img>
+        <p>(Made by Eliza Mahon)</p>
       </div>
     </>);
   }

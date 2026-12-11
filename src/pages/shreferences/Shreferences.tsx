@@ -29,6 +29,25 @@ Verdonen, M., Barrio, I. C., Barbero-Palacios, L., López-Blanco, E., Speed, J. 
         <h2>Shrumbers</h2>
         <p>
         An, R., Brush, H., Landro, A. D., Aepli, W., Baran, R., Floyd, H., Luijendijk, E., & Levine, J. (2026). Arctic shrub leaf trait, phenology, and growth measurements from a multi-factor climate change experiment on the North Slope of Alaska (2023-2025). https://doi.org/10.18739/A26Q1SK37 <br></br><br></br>
+        Anderson, M. J. R., Myers-Smith, I. H., Zaja, E., Thomas, H. J. D., Criado, M. G., Daskalova, G. N., Gallois, E., Šubrt, J. J., & Vellend, M. (2024). Earlier and increased growth of tundra willows after a decade of growth in a warmer common garden environment. https://ecoevorxiv.org/repository/view/8035/ <br></br><br></br>
+        Bokhorst, S., Jaakola, L., Karppinen, K., Edvinsen, G. K., Mæhre, H. K., & Bjerke, J. W. (2018). Contrasting survival and physiological responses of sub-Arctic plant types to extreme winter warming and nitrogen. Planta, 247(3), 635–648. https://doi.org/10.1007/s00425-017-2813-6 <br></br><br></br>
+        Rixen, C., Høye, T. T., Macek, P., Aerts, R., Alatalo, J. M., Anderson, J. T., Arnold, P. A., Barrio, I. C., Bjerke, J. W., Björkman, M. P., Blok, D., Blume-Werry, G., Boike, J., Bokhorst, S., Carbognani, M., Christiansen, C. T., Convey, P., Cooper, E. J., Cornelissen, J. H. C., … Zong, S. (2022). Winters are changing: Snow effects on Arctic and alpine tundra ecosystems. Arctic Science, 8(3), 572–608. https://doi.org/10.1139/as-2020-0058 <br></br><br></br>
+        </p>
+        <h2>Shresearch</h2>
+        <p>
+        An, R., Brush, H., Landro, A. D., Aepli, W., Baran, R., Floyd, H., Luijendijk, E., & Levine, J. (2026). Arctic shrub leaf trait, phenology, and growth measurements from a multi-factor climate change experiment on the North Slope of Alaska (2023-2025). https://doi.org/10.18739/A26Q1SK37 <br></br><br></br>
+
+        Climate change “squeezing” Arctic animals and plants: New circumpolar report. (n.d.). CAFF. Retrieved December 9, 2026, from https://www.caff.is/news/climate-change-squeezing-arctic-animals-and-plants-new-circumpolar-report/ <br></br><br></br>
+
+        How Guardians Monitor Climate Change. (2023, October 23). Land Needs Guardians. https://landneedsguardians.ca/videos/how-guardians-monitor-climate-change <br></br><br></br>
+
+        Land Cover Change. (n.d.). CAFF. Retrieved December 9, 2026, from https://www.caff.is/work/projects/land-cover-change/ <br></br><br></br>
+
+        Members – ShrubHub. (n.d.). Retrieved December 6, 2026, from https://shrubhub.biology.ualberta.ca/members/ <br></br><br></br>
+
+        ShrubTundra Project. (2016, May 29). Team Shrub. https://teamshrub.com/research/shrubtundra-project/ <br></br><br></br>
+
+        Vegetation. (n.d.). Retrieved December 9, 2026, from https://arcticbiodiversity.is/index.php/findings-start/vegetation <br></br><br></br>
         </p>
     </>)
 }
