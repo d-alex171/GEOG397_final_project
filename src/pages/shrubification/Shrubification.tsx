@@ -3,8 +3,8 @@ import "./shrubification.css"
 
 export default function Shrubification() {
     const lingonberry_desc = "Lingonberries produce various biological compounds to be able to withstand the cold temperatures. These compounds include high levels of vitamins and compounds with antimicrobial uses."
-    const cushion_plant = "Cushion plant growth form – low to ground"
-    const salix_arctica = "Salix Arctica (Arctic Willow) – grows low to the ground"
+    const cushion_plant = "This Silene specimen demonstrates a cushion plant growth form. This growth form is low to the ground in order to withstand high winds in the Arctic. The spherical shape occurs because of a build-up of dead plant matter, which helps to insulate the plant against cold temperatures."
+    const salix_arctica = "The Salix Arctica (Arctic Willow) is a prostrate woody shrub adapted to cold Arctic temperatures and high winds. When we discuss shrubification, we are talking about taller, greener shrubs – in most cases, not our friend the Arctic Willow."
 
     const lb_title = "By Jonas Bergsten - Photo taken by Jonas Bergsten using a Canon PowerShot G3., Public Domain, https://commons.wikimedia.org/wiki/Special:Redirect/page/1233144"
     const cp_title = "By Bjoertvedt - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/22551353"
