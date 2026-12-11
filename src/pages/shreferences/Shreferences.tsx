@@ -1,7 +1,7 @@
 export default function Shreferences() {
     return (
     <>
-        <h1>Shreferences</h1>
+        <h1>Shreferences (Shrub References)</h1>
         <h2>
         What is Shrubification?
         </h2>
